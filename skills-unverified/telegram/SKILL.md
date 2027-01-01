@@ -1,7 +1,7 @@
 ---
 name: telegram
 description: Read and navigate Telegram on Android. Use to find a chat, channel or contact, open it, read its messages, search inside it, read a channel's profile page, or read a value under Settings. The chat list itself cannot be read, so search is the only reliable way in. Read only. Never sends, joins, forwards or deletes anything.
-keywords: [telegram, chat, message, read, search, contact, channel, group, inbox, saved messages, folder, subscribers, settings, storage, language]
+keywords: [telegram, chat, message, read, search, contact, channel, group, inbox, saved messages, folder, subscribers, settings, storage, language, power saving]
 platform: android
 app_package: org.telegram.messenger
 author: KentBrian054
@@ -95,6 +95,21 @@ The Settings tab lists Account, Chat Settings, Privacy & Security, Notifications
 - To find a setting by name, tap **Search** in the top bar of the Settings tab, matched by description, and type the name. Each hit shows its path, for example "Languages" under "Chat Settings > Transcription" and "Language" on its own.
 - After typing "language", a tap on the text "Language" fails as ambiguous with two matches, because the search box matches case-insensitively. Tap the hit by its ref, or take the first match by index (index 0). The hit is listed before the box.
 - On a list of choices such as Language, the current value is the radio button that reports checked. Read it and do not tap another one or the translate switches above it.
+
+### Power Saving
+- Open **Power Saving** from Settings. It may be below Devices, so scroll until the row is fully visible.
+- Read **Power Saving Mode** and its activation choices: Off, When below 10%, and On. Do not touch the slider or choices.
+- Inspect these switches without changing them:
+  - Animated Stickers
+  - Animated Emoji
+  - Effects in Chats
+  - Animations in Calls
+  - Autoplay Videos
+  - Autoplay GIFs
+  - Particles
+  - Enable Smooth Transitions
+- Preserve displayed counts such as 2/2, 1/3 or 2/7 when reporting.
+- Treat every switch and slider as a setting control. Never change it during a read-only task.
 
 ## Do not act for the person
 - Never send, forward, reply, react, pin, edit or delete a message.
